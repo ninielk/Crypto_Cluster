@@ -1,0 +1,59 @@
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,SECURITY_NAME,TOKEN_LAUNCH_DATE,CONSENSUS_ALGORITHM,UNDERLYING_BLOCKCHAIN,PX_LAST
+A,Code,Label,Token Launch Date,Consensus Algorithm,Underlying Blockchain,Price
+XUT,XUTUSD Curncy,TerraUSD/US DOLLAR,1/11/2021,#N/A N Ap,#N/A N Ap,"0,013"
+XIC,XICUSD Curncy,Internet Computer/US DOLLAR,1/5/2021,Hybrid,Native,5
+XFL,XFLUSD Curncy,Flow/US DOLLAR,1/1/2021,Proof of Stake,Native,"0,338"
+XST,XSTUSD Curncy,Stacks/US DOLLAR,1/1/2021,#N/A N Ap,Native,"0,6148"
+XIN,XINUSD Curncy,Axie Infinity/US DOLLAR,1/11/2020,#N/A N Ap,#N/A N Ap,"2,224"
+XFI,XFIUSD Curncy,Filecoin/US DOLLAR,15/10/2020,Other,Native,"2,2953"
+XAV,XAVUSD Curncy,Avalanche/US DOLLAR,10/9/2020,Proof of Stake,Native,"17,59"
+XTK,XTKUSD Curncy,Curve DAO Token/US DOLLAR,14/8/2020,#N/A N Ap,#N/A N Ap,"0,5782"
+XSA,XSAUSD Curncy,Sand/US DOLLAR,1/8/2020,#N/A N Ap,#N/A N Ap,"0,2513"
+XEG,XEGUSD Curncy,Elrond/US DOLLAR,30/7/2020,Proof of Stake,Native,"13,4945"
+XDO,XDOUSD Curncy,Polkadot/US DOLLAR,26/5/2020,Proof of Stake,Native,"3,4983"
+XMA,XMAUSD Curncy,Polygon/US DOLLAR,19/5/2020,Proof of Stake,Native,"0,1879"
+XSO,XSOUSD Curncy,Solana/US DOLLAR,16/3/2020,Proof of Stake,Native,"142,1424"
+XAT,XATUSD Curncy,Cosmos/US DOLLAR,11/12/2019,Proof of Stake,Native,"3,9825"
+XDI,XDIUSD Curncy,Dai/US DOLLAR,1/11/2019,#N/A N Ap,#N/A N Ap,"0,9974"
+XFT,XFTUSD Curncy,FTX Token/US DOLLAR,5/8/2019,#N/A N Ap,#N/A N Ap,#N/A N/A
+XAO,XAOUSD Curncy,Algorand/US DOLLAR,11/6/2019,Proof of Stake,Native,"0,1693"
+XLU,XLUUSD Curncy,Terra Classic/US DOLLAR,29/4/2019,Proof of Stake,Native,"0,000058"
+XBI,XBIUSD Curncy,Binance Coin/US DOLLAR,18/4/2019,Delegated Proof of Stake,Native,"641,4351"
+XBW,XBWUSD Curncy,Wrapped Bitcoin/US DOLLAR,24/1/2019,#N/A N Ap,#N/A N Ap,"101811,059"
+XMK,XMKUSD Curncy,Maker/US DOLLAR,1/12/2018,#N/A N Ap,#N/A N Ap,"1856,8752"
+XUN,XUNUSD Curncy,Uniswap/US DOLLAR,2/11/2018,#N/A N Ap,#N/A N Ap,"7,047"
+XCR,XCRUSD Curncy,Cronos/US DOLLAR,1/11/2018,#N/A N Ap,#N/A N Ap,"0,0884"
+XFM,XFMUSD Curncy,Fantom/US DOLLAR,1/11/2018,Proof of Stake,Native,"0,2856"
+XUC,XUCUSD Curncy,USD Coin/US DOLLAR,1/9/2018,#N/A N Ap,#N/A N Ap,"0,9998"
+XHB,XHBUSD Curncy,Hedera Hashgraph/US DOLLAR,24/8/2018,Proof of Stake,Native,"0,1463"
+XVC,XVCUSD Curncy,VeChain/US DOLLAR,30/6/2018,Proof of Authority,Native,"0,0212"
+XXT,XXTUSD Curncy,Tezos/US DOLLAR,30/6/2018,Pure Proof of Stake,Native,"0,5236"
+XTR,XTRUSD Curncy,TRON/US DOLLAR,25/6/2018,Proof of Stake,Native,"0,2744"
+XEN,XENUSD Curncy,Enjin Coin/US DOLLAR,1/6/2018,#N/A N Ap,#N/A N Ap,"0,095"
+XVV,XVVUSD Curncy,Aave/US DOLLAR,1/11/2017,#N/A N Ap,#N/A N Ap,"249,16"
+XAD,XADUSD Curncy,Cardano/US DOLLAR,23/9/2017,Proof of Stake,Native,"0,5862"
+XLI,XLIUSD Curncy,Chainlink/US DOLLAR,4/9/2017,#N/A N Ap,#N/A N Ap,"12,7003"
+XBA,XBAUSD Curncy,Basic Attention Token/US DOLLA,1/9/2017,#N/A N Ap,#N/A N Ap,"0,1222"
+XMN,XMNUSD Curncy,Decentraland/US DOLLAR,1/9/2017,#N/A N Ap,#N/A N Ap,"0,2523"
+XBN,XBNUSD Curncy,Bitcoin Cash/US DOLLAR,1/8/2017,Proof of Work,Native,"468,58"
+XEO,XEOUSD Curncy,EOS/US DOLLAR,26/6/2017,Delegated Proof of Stake,Native,"0,5051"
+XZC,XZCUSD Curncy,Zcash/US DOLLAR,28/10/2016,Proof of Work,Native,"40,258"
+XTH,XTHUSD Curncy,Ethereum Classic/US DOLLAR,20/7/2016,Proof of Work,Native,"16,207"
+XIO,XIOUSD Curncy,IOTA/US DOLLAR,1/6/2016,Directed Acyclic Graph (DAG),Native,"0,1622"
+XLM,XLMUSD Curncy,Stellar/US DOLLAR,30/9/2015,Other,Native,"0,2448"
+XET,XETUSD Curncy,Ethereum/US DOLLAR,30/7/2015,Proof of Stake,Native,"2445,83"
+XDT,XDTUSD Curncy,Tether/US DOLLAR,1/7/2014,#N/A N Ap,#N/A N Ap,"1,0002"
+XMR,XMRUSD Curncy,Monero/US DOLLAR,18/4/2014,Proof of Work,Native,"315,6"
+XDH,XDHUSD Curncy,Dash/US DOLLAR,18/1/2014,Proof of Work,Native,"19,575"
+XDG,XDGUSD Curncy,Dogecoin/US DOLLAR,6/12/2013,Proof of Work,Native,"0,1642"
+XRP,XRPUSD Curncy,XRP/US DOLLAR,2/2/2013,Other,Native,"2,1417"
+XLC,XLCUSD Curncy,Litecoin/US DOLLAR,7/10/2011,Proof of Work,Native,"83,328"
+XBT,XBTUSD Curncy,Bitcoin/US DOLLAR,3/1/2009,Proof of Work,Native,"103996,98"
